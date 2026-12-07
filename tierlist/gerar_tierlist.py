@@ -10,42 +10,76 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, FPS = 1080, 1920, 30
 SAIDA = sys.argv[1] if len(sys.argv) > 1 else "tierlist_plot_twists_livros.mp4"
 
-TITULO = "TIER LIST"
-SUBTITULO = "PLOT TWISTS DE LIVROS"
+TITULO = "TIER LIST DE PLOT TWISTS"
+SUBTITULO = "LIVROS DE SUSPENSE"
 
-# (título em português, legenda (autor), tier, capa) — na ordem em que aparecem no vídeo
+# Mesma posição do reel original (@joshxreads). Títulos traduzidos.
+# (título em português, autor, tier, capa) — na ordem em que aparecem no vídeo
 FILMES = [
-    ("Por Trás de Seus Olhos", "Sarah Pinborough", "C", "olhos.jpg"),
-    ("A Paciente Silenciosa", "Alex Michaelides", "S", "paciente.jpg"),
-    ("A Mulher na Janela", "A. J. Finn", "D", "janela.jpg"),
-    ("Nunca Minta", "Freida McFadden", "A", "nunca.jpg"),
-    ("Verity", "Colleen Hoover", "B", "verity.jpg"),
-    ("Nós Morávamos Aqui", "Marcus Kliewer", "A", "moravamos.jpg"),
-    ("A Garota no Trem", "Paula Hawkins", "C", "trem.jpg"),
-    ("Garota Exemplar", "Gillian Flynn", "S", "exemplar.jpg"),
-    ("Objetos Cortantes", "Gillian Flynn", "B", "objetos.jpg"),
-    ("A Empregada", "Freida McFadden", "A", "empregada.jpg"),
+    ("A Empregada", "Freida McFadden", "B", "empregada.jpg"),
+    ("Um Lampejo no Escuro", "Stacy Willingham", "D", "flicker.jpg"),
+    ("A Paciente Silenciosa", "Alex Michaelides", "A", "paciente.jpg"),
+    ("Nunca Minta", "Freida McFadden", "C", "nunca.jpg"),
+    ("Daisy Darker", "Alice Feeney", "S", "daisy.jpg"),
+    ("O Massacre da Família Hope", "Riley Sager", "B", "hope.jpg"),
+    ("Um por Um", "Ruth Ware", "D", "onebyone.jpg"),
+    ("Por Trás de Seus Olhos", "Sarah Pinborough", "A", "olhos.jpg"),
+    ("56 Dias", "Catherine Ryan Howard", "C", "dias56.jpg"),
+    ("A Última Casa da Rua Needless", "Catriona Ward", "S", "needless.jpg"),
+    ("Assassinato no Grand Alpine Hotel", "Lucy Foley", "B", "alpine.jpg"),
+    ("Você Nunca Vai Saber", "Caleb Stephens", "D", "nuncasaber.jpg"),
+    ("Dissecação de um Assassinato", "Jo Murray", "A", "dissection.jpg"),
+    ("A Última Festa", "A. R. Torre", "C", "lastparty.jpg"),
+    ("Desenhos Ocultos", "Jason Rekulak", "S", "hidden.jpg"),
+    ("O Último Suspiro Dela", "Taylor Adams", "D", "breath.jpg"),
+    ("Aqui Só Tem Gente Boa", "Ashley Flowers", "B", "goodpeople.jpg"),
+    ("Uma História de Lugares Selvagens", "Shea Ernshaw", "A", "wildplaces.jpg"),
+    ("Adivinhe de Novo", "Charlie Donlea", "C", "guess.jpg"),
+    ("Nós Morávamos Aqui", "Marcus Kliewer", "S", "moravamos.jpg"),
 ]
+# posição de cada livro dentro da linha, igual ao reel (esquerda -> direita)
+ORDEM_NA_LINHA = {
+    "S": ["moravamos.jpg", "daisy.jpg", "needless.jpg", "hidden.jpg"],
+    "A": ["dissection.jpg", "paciente.jpg", "olhos.jpg", "wildplaces.jpg"],
+    "B": ["hope.jpg", "alpine.jpg", "goodpeople.jpg", "empregada.jpg"],
+    "C": ["lastparty.jpg", "dias56.jpg", "nunca.jpg", "guess.jpg"],
+    "D": ["nuncasaber.jpg", "flicker.jpg", "breath.jpg", "onebyone.jpg"],
+}
 PASTA_CAPAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "capas")
 CAPAS = {c: Image.open(os.path.join(PASTA_CAPAS, c)).convert("RGB") for *_, c in FILMES}
 
-TIERS = [("S", (255, 82, 82)), ("A", (255, 159, 67)), ("B", (254, 211, 48)),
-         ("C", (38, 222, 129)), ("D", (69, 170, 242))]
+TIERS = [("S", (236, 118, 108)), ("A", (246, 184, 108)), ("B", (249, 214, 106)),
+         ("C", (250, 240, 80)), ("D", (198, 242, 74))]
+ROTULOS = {"S": "EXPLODIU MINHA MENTE", "A": "ME CHOCOU", "B": "ME SURPREENDEU",
+           "C": "DESCONFIEI", "D": "JÁ ESPERAVA"}
+MENTA = (46, 236, 190)
 
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 f = lambda s: ImageFont.truetype(BOLD, s)
 F_TIT, F_SUB, F_TIER, F_TILE, F_TILE_ANO, F_BIG, F_BIG_ANO, F_END = (
-    f(120), f(54), f(110), f(28), f(20), f(72), f(42), f(64))
+    f(58), f(44), f(34), f(28), f(20), f(64), f(42), f(64))
 
-TOP, ROW_H, GAP, LABEL_W = 360, 250, 12, 190
+TOP, ROW_H, GAP, LABEL_W = 330, 262, 6, 250
 TILE_H = ROW_H - 24
-TILE_W, TILE_GAP = int(TILE_H * 2 / 3), 14
+TILE_W, TILE_GAP = int(TILE_H * 2 / 3), 12
 BIG_W, BIG_H = 460, 690  # capa grande no centro
 BG = (18, 18, 24)
 
 # tempos (segundos)
-INTRO, POP, HOLD, MOVE, PAUSE, OUTRO = 1.5, 0.25, 1.15, 0.45, 0.25, 3.5
+INTRO, POP, HOLD, MOVE, PAUSE, OUTRO = 1.2, 0.2, 0.85, 0.4, 0.1, 4.0
 STEP = POP + HOLD + MOVE + PAUSE
+
+
+def _fonte_rotulo():
+    """Maior fonte em que todas as palavras dos rótulos cabem na caixa."""
+    d = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    ft = F_TIER
+    while max(d.textlength(p, font=ft) for r in ROTULOS.values() for p in r.split()) > LABEL_W - 20:
+        ft = f(ft.size - 1)
+    return ft
+
+
+F_ROTULO = _fonte_rotulo()
 
 
 def ease(t):
@@ -70,8 +104,8 @@ def slot(i):
     """Posição (x, y) do tile do filme i dentro da sua linha."""
     tier = FILMES[i][2]
     r = [t for t, _ in TIERS].index(tier)
-    idx = sum(1 for j in range(i) if FILMES[j][2] == tier)
-    x = LABEL_W + 20 + idx * (TILE_W + TILE_GAP)
+    idx = ORDEM_NA_LINHA[tier].index(FILMES[i][3])
+    x = LABEL_W + 16 + idx * (TILE_W + TILE_GAP)
     y = TOP + r * (ROW_H + GAP) + (ROW_H - TILE_H) // 2
     return x, y
 
@@ -130,17 +164,24 @@ def frame(t):
     d = ImageDraw.Draw(img)
 
     # cabeçalho
-    for txt, fnt, y, c in ((TITULO, F_TIT, 90, "white"), (SUBTITULO, F_SUB, 230, (254, 211, 48))):
+    d.rounded_rectangle([50, 70, W - 50, 290], radius=36, fill=MENTA)
+    for txt, fnt, y in ((TITULO, F_TIT, 100), (SUBTITULO, F_SUB, 205)):
         tw = d.textlength(txt, font=fnt)
-        d.text(((W - tw) / 2, y), txt, font=fnt, fill=c)
+        d.text(((W - tw) / 2, y), txt, font=fnt, fill=(10, 10, 10))
 
     # linhas de tier
     for r, (nome, cor) in enumerate(TIERS):
         y = TOP + r * (ROW_H + GAP)
         d.rectangle([0, y, W, y + ROW_H], fill=(30, 30, 40))
         d.rectangle([0, y, LABEL_W, y + ROW_H], fill=cor)
-        tw = d.textlength(nome, font=F_TIER)
-        d.text(((LABEL_W - tw) / 2, y + (ROW_H - 130) / 2), nome, font=F_TIER, fill=BG)
+        ft = F_ROTULO
+        linhas = wrap(d, ROTULOS[nome], ft, LABEL_W - 20)
+        lh = ft.size + 8
+        cy = y + (ROW_H - len(linhas) * lh) / 2
+        for ln in linhas:
+            tw = d.textlength(ln, font=ft)
+            d.text(((LABEL_W - tw) / 2, cy), ln, font=ft, fill=(20, 20, 20))
+            cy += lh
 
     tl = t - INTRO
     atual = int(tl // STEP) if tl >= 0 else -1
@@ -155,7 +196,7 @@ def frame(t):
     if 0 <= atual < len(FILMES):
         n, a, tier, cp = FILMES[atual]
         lt = tl - atual * STEP
-        bx, by = (W - BIG_W) / 2, 470
+        bx, by = (W - BIG_W) / 2, 430
         if lt < POP + HOLD:
             e = ease(lt / POP)
             ov = Image.new("RGBA", (W, H), (0, 0, 0, int(170 * e)))
@@ -179,7 +220,7 @@ def frame(t):
         p = ease((t - fim) / 0.4)
         txt = "CONCORDA? COMENTA AÍ!"
         tw = d.textlength(txt, font=F_END)
-        y = 1700 + (1 - p) * 120
+        y = 1730 + (1 - p) * 120
         d.rounded_rectangle([(W - tw) / 2 - 30, y - 15, (W + tw) / 2 + 30, y + 90],
                             radius=24, fill=(255, 82, 82))
         d.text(((W - tw) / 2, y), txt, font=F_END, fill="white")
