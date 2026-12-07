@@ -1,30 +1,29 @@
-"""Gera um vídeo vertical (1080x1920) de tier list de plot twists de filmes.
+"""Gera um vídeo vertical (1080x1920) de tier list de plot twists.
 
 Uso: python3 gerar_tierlist.py [saida.mp4]
-Para mudar filmes/ranking, edite a lista FILMES abaixo.
+Para mudar itens/ranking, edite a lista FILMES abaixo (título, legenda, tier).
 """
 import subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
-SAIDA = sys.argv[1] if len(sys.argv) > 1 else "tierlist_plot_twists.mp4"
+SAIDA = sys.argv[1] if len(sys.argv) > 1 else "tierlist_plot_twists_livros.mp4"
 
 TITULO = "TIER LIST"
-SUBTITULO = "PLOT TWISTS DE FILMES"
+SUBTITULO = "PLOT TWISTS DE LIVROS"
 
-# (título em português, ano, tier) — na ordem em que aparecem no vídeo
+# (título em português, legenda (autor), tier) — na ordem em que aparecem no vídeo
 FILMES = [
-    ("Ilha do Medo", 2010, "A"),
-    ("A Vila", 2004, "D"),
-    ("Os Suspeitos", 1995, "S"),
-    ("Garota Exemplar", 2014, "B"),
-    ("Corra!", 2017, "C"),
-    ("O Sexto Sentido", 1999, "S"),
-    ("Os Outros", 2001, "B"),
-    ("Parasita", 2019, "A"),
-    ("Fragmentado", 2016, "C"),
-    ("O Grande Truque", 2006, "A"),
-    ("Clube da Luta", 1999, "S"),
+    ("Por Trás de Seus Olhos", "Sarah Pinborough", "C"),
+    ("A Paciente Silenciosa", "Alex Michaelides", "S"),
+    ("A Mulher na Janela", "A. J. Finn", "D"),
+    ("Nunca Minta", "Freida McFadden", "A"),
+    ("Verity", "Colleen Hoover", "B"),
+    ("Nós Morávamos Aqui", "Marcus Kliewer", "A"),
+    ("A Garota no Trem", "Paula Hawkins", "C"),
+    ("Garota Exemplar", "Gillian Flynn", "S"),
+    ("Objetos Cortantes", "Gillian Flynn", "B"),
+    ("A Empregada", "Freida McFadden", "A"),
 ]
 
 TIERS = [("S", (255, 82, 82)), ("A", (255, 159, 67)), ("B", (254, 211, 48)),
@@ -33,7 +32,7 @@ TIERS = [("S", (255, 82, 82)), ("A", (255, 159, 67)), ("B", (254, 211, 48)),
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 f = lambda s: ImageFont.truetype(BOLD, s)
 F_TIT, F_SUB, F_TIER, F_TILE, F_TILE_ANO, F_BIG, F_BIG_ANO, F_END = (
-    f(120), f(54), f(110), f(30), f(24), f(78), f(48), f(64))
+    f(120), f(54), f(110), f(28), f(20), f(72), f(42), f(64))
 
 TOP, ROW_H, GAP, LABEL_W = 360, 250, 12, 190
 TILE_W, TILE_H, TILE_GAP = 205, ROW_H - 24, 12
@@ -80,15 +79,19 @@ def card(draw, x, y, w, h, nome, ano, cor, f_nome, f_ano):
         f_nome = f(f_nome.size - 2)
         linhas = wrap(draw, nome.upper(), f_nome, w - 30)
     lh = f_nome.size + 8
-    total = len(linhas) * lh + f_ano.size + 10
+    total = len(linhas) * lh + len(wrap(draw, str(ano), f_ano, w - 30)) * (f_ano.size + 6) + 10
     cy = y + (h - total) / 2
     for ln in linhas:
         tw = draw.textlength(ln, font=f_nome)
         draw.text((x + (w - tw) / 2, cy), ln, font=f_nome, fill="white")
         cy += lh
-    a = str(ano)
-    tw = draw.textlength(a, font=f_ano)
-    draw.text((x + (w - tw) / 2, cy + 10), a, font=f_ano, fill=(180, 180, 195))
+    sub = wrap(draw, str(ano), f_ano, w - 30)
+    sh = f_ano.size + 6
+    cy += 10
+    for ln in sub:
+        tw = draw.textlength(ln, font=f_ano)
+        draw.text((x + (w - tw) / 2, cy), ln, font=f_ano, fill=(180, 180, 195))
+        cy += sh
 
 
 def cor_tier(t):
