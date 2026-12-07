@@ -64,6 +64,9 @@ TILE_H = ROW_H - 24
 TILE_W, TILE_GAP = int(TILE_H * 2 / 3), 12
 BIG_W, BIG_H = 460, 690  # capa grande no centro
 BG = (18, 18, 24)
+# Vídeo de fundo (já desacelerado para a duração toda). None = fundo liso.
+FUNDO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fundo", "fundo_lento.mp4")
+ESCURECER = 0.85  # 0 = vídeo normal, 1 = tudo preto
 
 # tempos (segundos)
 INTRO, POP, HOLD, MOVE, PAUSE, OUTRO = 1.2, 0.2, 0.85, 0.4, 0.1, 4.0
@@ -159,8 +162,11 @@ def cor_tier(t):
     return dict(TIERS)[t]
 
 
-def frame(t):
-    img = Image.new("RGB", (W, H), BG)
+def frame(t, fundo=None):
+    if fundo is None:
+        img = Image.new("RGB", (W, H), BG)
+    else:
+        img = Image.blend(fundo, Image.new("RGB", (W, H), (0, 0, 0)), ESCURECER)
     d = ImageDraw.Draw(img)
 
     # cabeçalho
@@ -172,7 +178,8 @@ def frame(t):
     # linhas de tier
     for r, (nome, cor) in enumerate(TIERS):
         y = TOP + r * (ROW_H + GAP)
-        d.rectangle([0, y, W, y + ROW_H], fill=(30, 30, 40))
+        faixa = img.crop((LABEL_W, y, W, y + ROW_H))
+        img.paste(Image.blend(faixa, Image.new("RGB", faixa.size, (30, 30, 40)), 0.6), (LABEL_W, y))
         d.rectangle([0, y, LABEL_W, y + ROW_H], fill=cor)
         ft = F_ROTULO
         linhas = wrap(d, ROTULOS[nome], ft, LABEL_W - 20)
@@ -237,8 +244,19 @@ def main():
          "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-preset", "medium",
          "-c:a", "aac", "-shortest", "-movflags", "+faststart", SAIDA],
         stdin=subprocess.PIPE)
+    leitor = None
+    if FUNDO and os.path.exists(FUNDO):
+        leitor = subprocess.Popen(
+            ["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", FUNDO,
+             "-vf", f"scale={W}:{H},fps={FPS}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+            stdout=subprocess.PIPE)
     for k in range(n):
-        proc.stdin.write(frame(k / FPS).tobytes())
+        fundo = None
+        if leitor:
+            fundo = Image.frombytes("RGB", (W, H), leitor.stdout.read(W * H * 3))
+        proc.stdin.write(frame(k / FPS, fundo).tobytes())
+    if leitor:
+        leitor.kill()
     proc.stdin.close()
     proc.wait()
     print(f"{SAIDA}: {total:.1f}s, {n} frames")
