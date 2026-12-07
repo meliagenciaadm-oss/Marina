@@ -1,9 +1,10 @@
 """Gera um vídeo vertical (1080x1920) de tier list de plot twists.
 
 Uso: python3 gerar_tierlist.py [saida.mp4]
-Para mudar itens/ranking, edite a lista FILMES abaixo (título, legenda, tier).
+Para mudar itens/ranking, edite a lista FILMES abaixo (título, legenda, tier, capa).
+As capas ficam na pasta capas/ (proporção de capa de livro, ~2:3).
 """
-import subprocess, sys
+import os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1920, 30
@@ -12,19 +13,21 @@ SAIDA = sys.argv[1] if len(sys.argv) > 1 else "tierlist_plot_twists_livros.mp4"
 TITULO = "TIER LIST"
 SUBTITULO = "PLOT TWISTS DE LIVROS"
 
-# (título em português, legenda (autor), tier) — na ordem em que aparecem no vídeo
+# (título em português, legenda (autor), tier, capa) — na ordem em que aparecem no vídeo
 FILMES = [
-    ("Por Trás de Seus Olhos", "Sarah Pinborough", "C"),
-    ("A Paciente Silenciosa", "Alex Michaelides", "S"),
-    ("A Mulher na Janela", "A. J. Finn", "D"),
-    ("Nunca Minta", "Freida McFadden", "A"),
-    ("Verity", "Colleen Hoover", "B"),
-    ("Nós Morávamos Aqui", "Marcus Kliewer", "A"),
-    ("A Garota no Trem", "Paula Hawkins", "C"),
-    ("Garota Exemplar", "Gillian Flynn", "S"),
-    ("Objetos Cortantes", "Gillian Flynn", "B"),
-    ("A Empregada", "Freida McFadden", "A"),
+    ("Por Trás de Seus Olhos", "Sarah Pinborough", "C", "olhos.jpg"),
+    ("A Paciente Silenciosa", "Alex Michaelides", "S", "paciente.jpg"),
+    ("A Mulher na Janela", "A. J. Finn", "D", "janela.jpg"),
+    ("Nunca Minta", "Freida McFadden", "A", "nunca.jpg"),
+    ("Verity", "Colleen Hoover", "B", "verity.jpg"),
+    ("Nós Morávamos Aqui", "Marcus Kliewer", "A", "moravamos.jpg"),
+    ("A Garota no Trem", "Paula Hawkins", "C", "trem.jpg"),
+    ("Garota Exemplar", "Gillian Flynn", "S", "exemplar.jpg"),
+    ("Objetos Cortantes", "Gillian Flynn", "B", "objetos.jpg"),
+    ("A Empregada", "Freida McFadden", "A", "empregada.jpg"),
 ]
+PASTA_CAPAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "capas")
+CAPAS = {c: Image.open(os.path.join(PASTA_CAPAS, c)).convert("RGB") for *_, c in FILMES}
 
 TIERS = [("S", (255, 82, 82)), ("A", (255, 159, 67)), ("B", (254, 211, 48)),
          ("C", (38, 222, 129)), ("D", (69, 170, 242))]
@@ -35,7 +38,9 @@ F_TIT, F_SUB, F_TIER, F_TILE, F_TILE_ANO, F_BIG, F_BIG_ANO, F_END = (
     f(120), f(54), f(110), f(28), f(20), f(72), f(42), f(64))
 
 TOP, ROW_H, GAP, LABEL_W = 360, 250, 12, 190
-TILE_W, TILE_H, TILE_GAP = 205, ROW_H - 24, 12
+TILE_H = ROW_H - 24
+TILE_W, TILE_GAP = int(TILE_H * 2 / 3), 14
+BIG_W, BIG_H = 460, 690  # capa grande no centro
 BG = (18, 18, 24)
 
 # tempos (segundos)
@@ -94,6 +99,28 @@ def card(draw, x, y, w, h, nome, ano, cor, f_nome, f_ano):
         cy += sh
 
 
+def capa(img, draw, x, y, w, h, arquivo, cor, borda):
+    x, y, w, h = int(x), int(y), max(2, int(w)), max(2, int(h))
+    img.paste(CAPAS[arquivo].resize((w, h), Image.LANCZOS), (x, y))
+    draw.rectangle([x - borda, y - borda, x + w + borda - 1, y + h + borda - 1], outline=cor, width=borda)
+
+
+def legenda(draw, y, nome, autor, alpha):
+    c1 = tuple(int(255 * alpha) for _ in range(3))
+    c2 = tuple(int(v * alpha) for v in (180, 180, 195))
+    fn = F_BIG
+    linhas = wrap(draw, nome.upper(), fn, W - 80)
+    while fn.size > 30 and len(linhas) > 2:
+        fn = f(fn.size - 4)
+        linhas = wrap(draw, nome.upper(), fn, W - 80)
+    for ln in linhas:
+        tw = draw.textlength(ln, font=fn)
+        draw.text(((W - tw) / 2, y), ln, font=fn, fill=c1)
+        y += fn.size + 10
+    tw = draw.textlength(autor, font=F_BIG_ANO)
+    draw.text(((W - tw) / 2, y + 8), autor, font=F_BIG_ANO, fill=c2)
+
+
 def cor_tier(t):
     return dict(TIERS)[t]
 
@@ -120,36 +147,31 @@ def frame(t):
 
     # filmes já posicionados
     for i in range(min(max(atual, 0), len(FILMES))):
-        n, a, tier = FILMES[i]
+        n, a, tier, cp = FILMES[i]
         x, y = slot(i)
-        card(d, x, y, TILE_W, TILE_H, n, a, cor_tier(tier), F_TILE, F_TILE_ANO)
+        capa(img, d, x, y, TILE_W, TILE_H, cp, cor_tier(tier), 4)
 
     # filme atual (aparece grande no centro, depois voa para a linha)
     if 0 <= atual < len(FILMES):
-        n, a, tier = FILMES[atual]
+        n, a, tier, cp = FILMES[atual]
         lt = tl - atual * STEP
-        BW, BH = 760, 520
-        bx, by = (W - BW) / 2, (H - BH) / 2 + 60
+        bx, by = (W - BIG_W) / 2, 470
         if lt < POP + HOLD:
-            s = 0.6 + 0.4 * ease(lt / POP)
-            w, h = BW * s, BH * s
-            x, y = bx + (BW - w) / 2, by + (BH - h) / 2
-            fn, fa = F_BIG, F_BIG_ANO
-            cor = (255, 255, 255)
+            e = ease(lt / POP)
+            ov = Image.new("RGBA", (W, H), (0, 0, 0, int(170 * e)))
+            img.paste(ov, (0, 0), ov)
+            d = ImageDraw.Draw(img)
+            s_ = 0.6 + 0.4 * e
+            w, h = BIG_W * s_, BIG_H * s_
+            capa(img, d, bx + (BIG_W - w) / 2, by + (BIG_H - h) / 2, w, h, cp, (255, 255, 255), 6)
+            legenda(d, by + BIG_H + 40, n, a, e)
         else:
             p = ease((lt - POP - HOLD) / MOVE)
             sx, sy = slot(atual)
             x, y = bx + (sx - bx) * p, by + (sy - by) * p
-            w, h = BW + (TILE_W - BW) * p, BH + (TILE_H - BH) * p
-            fn = f(int(F_BIG.size + (F_TILE.size - F_BIG.size) * p))
-            fa = f(int(F_BIG_ANO.size + (F_TILE_ANO.size - F_BIG_ANO.size) * p))
-            cor = cor_tier(tier) if p > 0.5 else (255, 255, 255)
-        # escurece o fundo enquanto o card está grande
-        if lt < POP + HOLD:
-            ov = Image.new("RGBA", (W, H), (0, 0, 0, int(150 * ease(lt / POP))))
-            img.paste(ov, (0, 0), ov)
-            d = ImageDraw.Draw(img)
-        card(d, x, y, w, h, n, a, cor, fn, fa)
+            w, h = BIG_W + (TILE_W - BIG_W) * p, BIG_H + (TILE_H - BIG_H) * p
+            cor = cor_tier(tier) if p > 0.4 else (255, 255, 255)
+            capa(img, d, x, y, w, h, cp, cor, 6 if p < 0.5 else 4)
 
     # final
     fim = INTRO + len(FILMES) * STEP
