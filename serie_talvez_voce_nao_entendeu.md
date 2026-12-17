@@ -20,31 +20,36 @@ O mesmo vídeo vai pro TikTok, Reels e Shorts. Depois, junta tudo num vídeo lon
 
 ---
 
-## Roteiro: Parte 1, as bruxas da Latvéria
+## Roteiro: Parte 1, as bruxas da Latvéria (versão 2)
 
-**Texto na tela (gancho):** "Ninguém te explicou quem são as bruxas da Latvéria"
+**Texto na tela (gancho):** "O nome da esposa do Destino entrega quem são as bruxas?"
+**Legenda:** ⚠️ Spoilers de Vingadores: Doutor Destino (Doomsday)
 
-**[0–5s] Gancho**
-"Muita gente saiu de Doomsday irritada porque o filme não diz quem são as bruxas da Latvéria. Mas tem pista, sim, e ela tá nos quadrinhos."
+**[0–4s] Gancho**
+"A esposa do Doutor Destino no filme se chama Valéria. E esse nome pode ser a pista de quem são as bruxas da Latvéria."
 
-**[5–15s] O que o filme mostra**
-"No filme elas são só isso: três bruxas mascaradas que servem o Destino. Uma delas ataca o Xavier e quebra a conexão dele com o Bob. Nome, rosto, origem? Nada."
+**[4–12s] O problema**
+"Muita gente saiu do cinema irritada porque o filme nunca diz quem são elas. Três bruxas mascaradas, uma delas derruba o Xavier e a conexão com o Bob, e acabou. Nome, rosto, origem: nada."
 
-**[15–25s] O que os diretores disseram**
-"E isso foi de propósito. O Joe Russo disse que o Destino deles é um feiticeiro poderoso que estudou uma magia antiga e sombria, e que as bruxas são uma extensão desse mundo. E falou que elas têm uma história que vem dos quadrinhos e outra que é surpresa."
+**[12–20s] Foi de propósito**
+"E não foi esquecimento. O Joe Russo disse que as bruxas são uma extensão da magia sombria do Destino, e que elas têm uma história que vem dos quadrinhos e outra que é surpresa."
 
-**[25–45s] A teoria mais forte**
-"A pista mais forte veio de um boneco. A Hot Toys lançou uma figura de uma delas chamada 'Haazareth Emerald'. Nos quadrinhos, os Haazareth são três demônios. O Destino fez um pacto com eles: matou a mulher que ele amava, a Valéria, e entregou a alma dela em troca de poder.
-Agora lembra do filme: a esposa do Destino também se chama Valéria. Coincidência? Acho que não."
+**[20–40s] A pista**
+"A Hot Toys lançou um boneco de uma delas com o nome de 'Haazareth Emerald'. E Haazareth não é um nome qualquer.
+Nos quadrinhos, os Haazareth são três demônios. Pra ganhar poder, o Destino fez um pacto com eles: matou a mulher que ele amava e entregou a alma dela. O nome dela? Valéria."
 
-**[45–55s] As outras teorias**
-"Teve gente apostando na Wanda, por causa da cena pós-créditos de VisionQuest. Mas a Wanda aparece congelada no cofre do Destino, então essa teoria ficou fraca. Outra possibilidade é a mãe do Destino, a Cynthia, que nos quadrinhos era bruxa e foi quem ensinou magia pra ele."
+**[40–50s] A ligação com o filme**
+"No filme, o Destino perde a esposa, Valéria, e é isso que transforma ele no vilão. Três bruxas, um pacto, uma Valéria morta. Tá muito parecido pra ser coincidência."
 
-**[55–65s] Fechamento + opinião**
-"Pra mim, elas não foram reveladas porque a revelação é de Guerras Secretas. [SUA OPINIÃO AQUI: você gostou ou não dessa escolha?]
-E você, acha que são os Haazareth ou alguém que a gente já conhece? Comenta aí que a parte 2 já vem."
+**[50–58s] Descartando o resto, rápido**
+"E a Wanda? Ela aparece congelada no cofre, então não é ela. Clea e Sylvie? Nenhuma cena liga as duas ao trio."
+
+**[58–68s] Fechamento + opinião**
+"[SUA OPINIÃO: você acha que o filme errou em não revelar, ou foi uma boa guardar pra Guerras Secretas?]
+Comenta aí: Haazareth ou alguém que a gente já conhece? Parte 2 já vem."
+
+**Observação:** a parte do boneco, da fala do Russo e dos quadrinhos vem de matérias publicadas antes da estreia. Por isso o roteiro fala em "pista", não em "confirmado".
 
 **Fontes:**
 - Entrevista do Joe Russo à Entertainment Weekly, via ComicBookMovie (29/11/2026)
 - ComicBookMovie sobre a figura Hot Toys "Haazareth Emerald" e os Haazareth Three de Fantastic Four #69 (08/12/2026)
-- Den of Geek sobre as teorias da Wanda e da Cynthia von Doom (11/11/2026)
