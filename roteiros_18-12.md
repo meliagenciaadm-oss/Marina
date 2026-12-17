@@ -159,3 +159,33 @@ Agora lembra como o filme termina: o Steve, o único que lembra de tudo, virando
 - Se a cena pós-créditos mostra mesmo Hulks vermelhos montando dinossauros (é o que GamesRadar e CULTR descrevem)
 - Se o Steve aparece com o Dinossauro Demônio no final, como diz o comentário. Eu não achei essa informação nas fontes; se não aparecer, fale só que ele vira gladiador
 - O fim da HQ (o Rei Vermelho já tinha matado o Bucky há muito tempo) vem de resumos de fãs; por isso o roteiro só insinua
+
+---
+
+## EXTRA 2: "Por que o Steve não levantou o martelo?" (teoria)
+**Duração:** 45–60s · **Spoiler, com aviso** · Você falando para a câmera, tom de conversa
+**Texto na tela (gancho):** Por que o Steve não levantou o Mjolnir? 🔨
+**Legenda:** ⚠️ Spoiler de Vingadores: Doutor Destino. Tô com essa teoria na cabeça… concorda ou tô viajando? #VingadoresDoutorDestino #Doomsday #CapitaoAmerica #Mjolnir #Marvel
+
+**[0–5s] Gancho**
+"Tem uma coisa de Vingadores: Doutor Destino que não sai da minha cabeça. Vê se você concorda comigo. Ah, e tem spoiler."
+
+**[5–15s] A cena**
+"Quando o Steve vai atacar o Doutor Destino, ele tenta pegar o martelo do Thor… e não consegue."
+
+**[15–28s] Primeira teoria (e por que não é isso)**
+"Na hora eu pensei: é porque o Thor morreu, então o martelo perdeu a energia. Mas pensando melhor, não faz sentido. O feitiço do Mjolnir foi do Odin, não do Thor. E o Odin morreu em Ragnarok, e mesmo assim o Steve levantou o martelo em Ultimato. O martelo não depende de ninguém estar vivo."
+
+**[28–45s] Minha teoria**
+"Então eu acho que o Steve deixou de ser digno. O feitiço é claro: só quem for digno pode erguer o martelo.
+Em Ultimato, o Steve lutava pra proteger todo mundo. Aqui é diferente: o Destino levou o filho dele. A partir do momento que o Steve sente esse desejo de aniquilar o inimigo pessoal dele, aquela raiva, aquela vingança… ele deixa de ser digno."
+
+**[45–52s] Base nos quadrinhos**
+"E isso já aconteceu nos quadrinhos: em Pecado Original, de 2014, o próprio Thor perde a dignidade e não consegue mais levantar o martelo."
+
+**[52–60s] Fechamento**
+"Então, vocês concordam comigo ou eu tô viajando? Comenta aqui, porque eu quero saber se mais alguém pensou nisso."
+
+**Confira antes de gravar:**
+- Se o Steve tenta pegar o martelo antes ou depois de o Destino levar o James (a teoria funciona melhor se for depois)
+- Nos quadrinhos, em Original Sin (2014), Thor fica indigno depois de ouvir um segredo do Nick Fury. Se quiser contar isso no vídeo, fale só que "ele ouve um segredo e perde a dignidade"
