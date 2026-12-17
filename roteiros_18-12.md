@@ -4,42 +4,48 @@ Trechos entre [colchetes] são para você preencher com a sua opinião ou são o
 
 ---
 
-## 1. REELS: "A crítica errou sobre Doutor Destino" (versão 2: rebatendo a crítica)
-**Duração:** 75–90s · **Sem spoiler** · Você falando para a câmera, com prints na tela quando citar dados
-**Texto na tela (capa):** A CRÍTICA ERROU SOBRE DOUTOR DESTINO
-**Legenda:** A crítica deu a nota mais baixa da história dos Vingadores. Eu discordo, e trouxe provas 👇 (sem spoilers) #VingadoresDoutorDestino #Doomsday #Marvel #MCU
+## 1. REELS: "Eu vou defender Doutor Destino" (versão 3)
+**Duração:** 2 a 2min30 · **Spoilers leves, com aviso** · Você falando para a câmera, com cenas do filme e páginas dos quadrinhos na tela
+**Texto na tela (capa):** A CRÍTICA ODIOU. EU VOU DEFENDER.
+**Legenda:** ⚠️ Spoilers leves de Vingadores: Doutor Destino. Fan service na medida, história amarrada e muita referência aos quadrinhos 👇 #VingadoresDoutorDestino #Doomsday #Marvel #GuerrasSecretas
 
-**[0–4s] Gancho**
-"A crítica deu pra Doutor Destino a nota mais baixa da história dos Vingadores. E eu vou te provar que ela tá errando de novo."
+**[0–5s] Gancho**
+"A crítica tá dizendo que Doutor Destino é bagunçado, corrido e só fan service. Eu assisti e vou defender esse filme. Tem spoiler leve, hein."
 
-**[4–10s] O contexto (curto)** [print do Rotten Tomatoes]
-"Uns 50% no Rotten Tomatoes. As três reclamações principais: personagem demais, fan service demais e um filme que só prepara o próximo. Vamos uma por uma."
+**[5–30s] Fan service na medida certa**
+"Primeiro: o que é fan service? É quando o filme te dá algo que você, fã, esperava ver. E aqui não tinha como fugir. A gente tá falando de multiverso. Multiverso é justamente o encontro de todos os universos, então os outros personagens tinham que aparecer.
+E o mais importante: ninguém tá ali só pra fazer pose. O Homem-Formiga se sacrifica pra destruir um canhão. A Sue e o Namor destroem outro. O Shang-Chi e o Magneto usam os Dez Anéis pra frear as Terras. O Xavier segura tudo com o Bob. Cada um tem função na história. Dá pra contar no dedo quem não precisava estar ali."
 
-**[10–30s] 1. "Tem personagem demais, é bagunçado"** [print das manchetes de 2018]
-"Sabe qual outro filme ouviu exatamente isso? Guerra Infinita. Em 2018, a Rolling Stone chamou de 'engavetamento de super-heróis', a TechCrunch de 'abarrotado', e a AV Club deu nota C+ dizendo que era filme demais pra um filme só.
-Hoje Guerra Infinita é um dos filmes mais amados da Marvel. O público deu nota A no CinemaScore e o filme passou de 2 bilhões de dólares."
+**[30–55s] Não é corrido: a história se amarra**
+"Falaram que é corrido e cortado. Não é. Tudo se encaixa, e quem leu os quadrinhos percebe.
+Nos quadrinhos, o Victor von Doom e o Reed Richards estudaram juntos na faculdade. O Destino fez um experimento, o Reed avisou que tinha um erro, o Destino ignorou, a máquina explodiu e desfigurou o rosto dele. E ele passou a vida culpando o Reed.
+No filme é igual, só que com outro culpado: o Reed procura o antigo colega de faculdade, e a explosão que destrói a vida do Destino é causada pela chegada do Steve. O ódio do Destino tem motivo, tem origem, tem coerência."
 
-**[30–48s] 2. "É só preparação pro próximo filme"**
-"Em 1980, O Império Contra-Ataca saiu com críticas mornas, com gente reclamando que o filme não terminava, que o vilão vencia. Hoje ele é considerado o melhor Star Wars de todos, com 93% no Rotten Tomatoes.
-E não é acidente: os irmãos Russo disseram que Doutor Destino e Guerras Secretas são duas partes da mesma história, e que as polêmicas foram, nas palavras deles, 'premeditadas'. Eles sabiam onde ia doer."
+**[55s–1min25] Doutor Destino é o Guerra Infinita de Guerras Secretas**
+"E o filme é fiel ao caminho dos quadrinhos. Antes de Guerras Secretas, o Jonathan Hickman escreveu as incursões: Terras colidindo e os heróis tendo que destruir outros mundos pra salvar o deles. É exatamente a abertura com o Homem-Aranha do Tobey.
+Em Guerras Secretas de 2015, os dois últimos universos colidem, o Destino rouba um poder divino, junta o que sobrou num planeta só, o Mundo Bélico, e vira o Deus-Imperador. Ninguém lembra que o mundo era diferente. Ele até toma a Sue como esposa e os filhos dela como dele, e por isso faz sentido o Quarteto aparecer ao lado dele no trono.
+E os sobreviventes chegam ao Mundo Bélico numa nave, depois que tudo acabou. Exatamente como a cápsula da Stark no final.
+Doutor Destino prepara o terreno pra Guerras Secretas do mesmo jeito que Guerra Infinita preparou pra Ultimato: o vilão vence, e a resposta vem no próximo."
 
-**[48–64s] 3. "É fan service demais"**
-"Ultimato é praticamente duas horas de fan service: o 'Vingadores, avante', o Capitão levantando o Mjolnir. E Ultimato tem 94% da crítica.
-Fan service não é defeito quando é a recompensa de 17 anos de história. E o que até quem odiou o filme elogia? O Robert Downey Jr. como Destino."
+**[1min25–1min50] Expectativa não é defeito do filme**
+"Muita coisa que o pessoal tá criticando é expectativa que as próprias pessoas criaram. As bruxas da Latvéria: em nenhum momento a Marvel prometeu revelar quem são. E o diretor já disse que a identidade delas é surpresa.
+A Wanda: todo mundo comemorou quando ela apareceu, mas o arco dela não é agora, é em Guerras Secretas. [Sua aposta: o Visão, o Billy e o Tommy aparecendo com ela.]"
 
-**[64–80s] Sua opinião + fechamento**
-"Eu saí do cinema achando épico. [1 frase sua: o momento que mais te arrepiou, sem spoiler.]
-E a nota do público ainda nem saiu. Salva esse vídeo e me cobra quando sair. E me conta: você vai pelo que a crítica diz ou vai ver com os próprios olhos?"
+**[1min50–2min10] Fase nova + sua única crítica**
+"É uma fase nova da Marvel, e óbvio que a gente ia estranhar algumas coisas. Não dava pra repetir a fórmula de antes. E, sinceramente, a Marvel precisava disso, depois de vários filmes fracos pós-Ultimato.
+Minha única crítica: [quais cenas você acha que não precisavam estar lá]. Fora isso, pra mim, foi épico."
 
-**Provas para colocar na tela:**
-- Rotten Tomatoes de Doutor Destino (~46–51%, mais baixa de um filme dos Vingadores)
-- Manchetes de Guerra Infinita em 2018: Rolling Stone ("superhero pile-up"), TechCrunch ("overstuffed adventure"), AV Club ("way too much movie")
-- Guerra Infinita: CinemaScore A, mais de US$ 2 bilhões
-- O Império Contra-Ataca: críticas mistas em 1980, hoje 93% no Rotten Tomatoes
-- Ultimato: 94% no Rotten Tomatoes
-- Joe Russo: "We know where the controversy will lie; those are premeditated" (via Variety/ComicBook)
+**[2min10–2min25] Fechamento**
+"Então não: não é bagunçado, não é só fan service. É a primeira metade de uma história que fecha em Guerras Secretas. E você, o que achou? Comenta aqui."
 
-**Cuidado:** a nota no Rotten Tomatoes ainda está mudando. Confira o número do dia antes de gravar.
+**Referências de quadrinhos para mostrar na tela:**
+- Origem do Destino e da rivalidade com o Reed: Fantastic Four Annual #2 (1964)
+- As incursões: Avengers e New Avengers do Jonathan Hickman (2012–2015)
+- Guerras Secretas (Secret Wars, 2015), de Jonathan Hickman e Esad Ribić: Mundo Bélico, Destino como Deus-Imperador, Sue como esposa dele, a nave dos sobreviventes
+
+**Confira antes de gravar:**
+- Os papéis que você vai citar (quem destrói cada canhão, Shang-Chi e Magneto freando as Terras) batem com o que você viu
+- Use as cenas e páginas como pano de fundo para não ficar só você falando por 2 minutos
 
 ---
 
