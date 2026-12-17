@@ -4,28 +4,42 @@ Trechos entre [colchetes] são para você preencher com a sua opinião ou são o
 
 ---
 
-## 1. REELS: "A crítica chamou de desastre. Eu assisti e…"
-**Duração:** 45–60s · **Sem spoiler** · Você falando para a câmera
-**Texto na tela (capa):** A CRÍTICA ODIOU DOUTOR DESTINO?
-**Legenda:** Sem spoilers! A crítica tá dividida e eu vou dar minha opinião sincera 👇 #VingadoresDoutorDestino #Doomsday #Marvel
+## 1. REELS: "A crítica errou sobre Doutor Destino" (versão 2: rebatendo a crítica)
+**Duração:** 75–90s · **Sem spoiler** · Você falando para a câmera, com prints na tela quando citar dados
+**Texto na tela (capa):** A CRÍTICA ERROU SOBRE DOUTOR DESTINO
+**Legenda:** A crítica deu a nota mais baixa da história dos Vingadores. Eu discordo, e trouxe provas 👇 (sem spoilers) #VingadoresDoutorDestino #Doomsday #Marvel #MCU
 
-**[0–3s] Gancho**
-"A crítica tá chamando Vingadores: Doutor Destino de desastre. Eu assisti ontem e vou ser sincera com vocês."
+**[0–4s] Gancho**
+"A crítica deu pra Doutor Destino a nota mais baixa da história dos Vingadores. E eu vou te provar que ela tá errando de novo."
 
-**[3–15s] O contexto** [na tela: print da nota]
-"O filme estreou com 46% no Rotten Tomatoes. Subiu pra 51%, mas ainda tá na zona 'podre'. Teve crítico comparando com Star Wars: A Ascensão Skywalker e chamando de 'o primeiro desastre da Marvel', e esse post passou de 2 milhões de visualizações."
+**[4–10s] O contexto (curto)** [print do Rotten Tomatoes]
+"Uns 50% no Rotten Tomatoes. As três reclamações principais: personagem demais, fan service demais e um filme que só prepara o próximo. Vamos uma por uma."
 
-**[15–25s] Do que reclamam**
-"As reclamações são sempre as mesmas: fan service demais, herói demais pra pouco tempo, e um filme que quem não acompanha a Marvel não vai entender."
+**[10–30s] 1. "Tem personagem demais, é bagunçado"** [print das manchetes de 2018]
+"Sabe qual outro filme ouviu exatamente isso? Guerra Infinita. Em 2018, a Rolling Stone chamou de 'engavetamento de super-heróis', a TechCrunch de 'abarrotado', e a AV Club deu nota C+ dizendo que era filme demais pra um filme só.
+Hoje Guerra Infinita é um dos filmes mais amados da Marvel. O público deu nota A no CinemaScore e o filme passou de 2 bilhões de dólares."
 
-**[25–32s] O que todo mundo elogia**
-"Mas tem uma coisa que até quem odiou elogia: o Robert Downey Jr. como Destino."
+**[30–48s] 2. "É só preparação pro próximo filme"**
+"Em 1980, O Império Contra-Ataca saiu com críticas mornas, com gente reclamando que o filme não terminava, que o vilão vencia. Hoje ele é considerado o melhor Star Wars de todos, com 93% no Rotten Tomatoes.
+E não é acidente: os irmãos Russo disseram que Doutor Destino e Guerras Secretas são duas partes da mesma história, e que as polêmicas foram, nas palavras deles, 'premeditadas'. Eles sabiam onde ia doer."
 
-**[32–50s] Sua opinião** [o coração do vídeo]
-"Agora, minha opinião: [concorda ou não com a crítica? fale de 1 coisa que você amou e 1 que te incomodou, sem spoiler]."
+**[48–64s] 3. "É fan service demais"**
+"Ultimato é praticamente duas horas de fan service: o 'Vingadores, avante', o Capitão levantando o Mjolnir. E Ultimato tem 94% da crítica.
+Fan service não é defeito quando é a recompensa de 17 anos de história. E o que até quem odiou o filme elogia? O Robert Downey Jr. como Destino."
 
-**[50–60s] Fechamento**
-"Então: [sua conclusão em uma frase, ex.: 'não é Ultimato, mas tá longe de ser desastre']. E você, acha que a crítica exagerou? Comenta aqui."
+**[64–80s] Sua opinião + fechamento**
+"Eu saí do cinema achando épico. [1 frase sua: o momento que mais te arrepiou, sem spoiler.]
+E a nota do público ainda nem saiu. Salva esse vídeo e me cobra quando sair. E me conta: você vai pelo que a crítica diz ou vai ver com os próprios olhos?"
+
+**Provas para colocar na tela:**
+- Rotten Tomatoes de Doutor Destino (~46–51%, mais baixa de um filme dos Vingadores)
+- Manchetes de Guerra Infinita em 2018: Rolling Stone ("superhero pile-up"), TechCrunch ("overstuffed adventure"), AV Club ("way too much movie")
+- Guerra Infinita: CinemaScore A, mais de US$ 2 bilhões
+- O Império Contra-Ataca: críticas mistas em 1980, hoje 93% no Rotten Tomatoes
+- Ultimato: 94% no Rotten Tomatoes
+- Joe Russo: "We know where the controversy will lie; those are premeditated" (via Variety/ComicBook)
+
+**Cuidado:** a nota no Rotten Tomatoes ainda está mudando. Confira o número do dia antes de gravar.
 
 ---
 
