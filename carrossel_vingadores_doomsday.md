@@ -76,7 +76,7 @@ O Thor hesita por um segundo, e esse segundo custa a vida dele. **O Destino mata
 
 ## SLIDE 16: Por que o Destino tem a cara do Tony?
 O Destino é o Victor von Doom da Terra-828, vivido pelo Robert Downey Jr. Segundo o Kevin Feige, **ele não é uma variante do Tony Stark**, mas o rosto igual é proposital e deve ser explicado em Guerras Secretas.
-Uma das **bruxas da Latvéria** ainda ataca o Xavier, quebra a conexão dele com o Bob, e a contenção das Terras cai.
+Uma das **bruxas da Latvéria** ataca o Xavier e quebra a conexão dele com o Bob. A contenção das Terras cai, e o filme dá a entender que **o Bob morre** ali.
 
 ## SLIDE 17: O ritual e o Mundo Bélico 🌍
 As Terras 616 e 828 colidem. Pro ritual final, o Destino precisa de uma alma pura, e ele **sacrifica o James**, filho do Steve. ⚠️ (o filme deixa no ar se ele morreu mesmo)
@@ -94,7 +94,7 @@ Também tem uma homenagem ao **Patrick Stewart** nos créditos, e uma cena extra
 🔸 O Steve, que lembra de tudo, vai tentar reunir os heróis que perderam a memória
 🔸 Tony Stark x Doutor Destino: o confronto que o filme inteiro prepara
 🔸 O destino do James e do Thor ainda está em aberto
-🔸 Vision e Bob ficaram de fora e podem ser peças-chave
+🔸 O Bob morreu mesmo? E o Visão, que ficou de fora, pode ser peça-chave
 🔸 Os dinossauros e Hulks Vermelhos vêm direto dos quadrinhos de Guerras Secretas do Hickman
 
 E aí, qual foi a cena que mais te pegou? Comenta aqui 👇
