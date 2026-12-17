@@ -126,3 +126,36 @@ Comenta aqui qual teoria você acha que vai acontecer, que eu vou voltar nesse v
 ## Observações
 - O Feige dizer que o Destino não é variante do Tony, o Tony da cápsula ter chegado depois do feitiço de memória e as teorias da seção 4 a 7 vêm de sites (Wikipedia, The Sacred Timeline, GamesRadar). Fale como teoria.
 - Confira com o que você viu: quem é congelado no cofre, se o Steve vira lutador nas arenas e a ordem da cena final.
+
+---
+
+## EXTRA: "A cena pós-créditos que só quem leu a HQ entendeu"
+**Duração:** 50–70s · **Spoiler, com aviso** · Serve para Reels e TikTok
+**Texto na tela (gancho):** Hulks vermelhos em dinossauros?! Eu explico 🦖
+**Legenda:** ⚠️ Spoiler da cena pós-créditos de Vingadores: Doutor Destino. A explicação tá nos quadrinhos 👇 #VingadoresDoutorDestino #Doomsday #PlanetaHulk #GuerrasSecretas
+
+**[0–3s] Gancho**
+"Hulks vermelhos montando dinossauros. Parece aleatório, mas essa cena pós-créditos já entrega o próximo filme. Spoiler, hein."
+
+**[3–12s] A cena**
+"A cena tem só uns segundos e passou só nas sessões Infinity Vision: Hulks vermelhos montando dinossauros no Mundo Bélico. Muita gente nem viu, e quem viu ficou sem entender."
+
+**[12–28s] O que é isso nos quadrinhos**
+"Nos quadrinhos de Guerras Secretas, o Mundo Bélico é dividido em territórios, e cada um é um pedaço de uma realidade diferente. Um deles se chama Greenland, a Terra Verde, e é infestado de Hulks selvagens. Isso aparece na HQ Planeta Hulk, de 2015."
+
+**[28–45s] Quem vai pra lá**
+"E quem o Destino manda pra lá? O Steve Rogers, como gladiador, com um parceiro: o Dinossauro Demônio, aquele dinossauro vermelho gigante. A missão dele é matar o Rei Vermelho, que mantém o Bucky prisioneiro.
+Agora lembra como o filme termina: o Steve, o único que lembra de tudo, virando lutador nas arenas do Destino. E o Bucky foi capturado no ataque ao castelo."
+
+**[45–58s] O que isso significa**
+"Ou seja, essa cena de três segundos pode estar mostrando pra onde o Steve vai em Guerras Secretas. E nos quadrinhos essa missão não termina bem pro Bucky… [sua opinião: você acha que o MCU vai seguir isso?]"
+
+**[58–65s] Fechamento**
+"Por isso eu falo: Doutor Destino tem resposta pra tudo, só que ela tá nos quadrinhos. Quer que eu explique mais cenas assim? Comenta 'parte 2'."
+
+**Referência para mostrar na tela:** Planet Hulk (2015), de Sam Humphries e Marc Laming, minissérie de Guerras Secretas. Capas com o Steve e o Dinossauro Demônio.
+
+**Confira antes de gravar:**
+- Se a cena pós-créditos mostra mesmo Hulks vermelhos montando dinossauros (é o que GamesRadar e CULTR descrevem)
+- Se o Steve aparece com o Dinossauro Demônio no final, como diz o comentário. Eu não achei essa informação nas fontes; se não aparecer, fale só que ele vira gladiador
+- O fim da HQ (o Rei Vermelho já tinha matado o Bucky há muito tempo) vem de resumos de fãs; por isso o roteiro só insinua
