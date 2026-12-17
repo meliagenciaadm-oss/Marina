@@ -29,7 +29,7 @@ Doutor Destino prepara o terreno pra Guerras Secretas do mesmo jeito que Guerra 
 
 **[1min25–1min50] Expectativa não é defeito do filme**
 "Muita coisa que o pessoal tá criticando é expectativa que as próprias pessoas criaram. As bruxas da Latvéria: em nenhum momento a Marvel prometeu revelar quem são. E o diretor já disse que a identidade delas é surpresa.
-A Wanda: todo mundo comemorou quando ela apareceu, mas o arco dela não é agora, é em Guerras Secretas. [Sua aposta: o Visão, o Billy e o Tommy aparecendo com ela.]"
+A Wanda: todo mundo comemorou quando ela apareceu, mas o arco dela não é agora. E tem pista nos quadrinhos: em A Cruzada das Crianças, os filhos dela, o Billy e o Tommy, saem atrás da Wanda e encontram ela na Latvéria, sem memória e noiva do Doutor Destino, que queria roubar a magia dela. Agora lembra: em VisionQuest, o Destino acorda a Wanda e diz 'seu poder será meu'. O Visão voltou, o Billy já apareceu em Agatha Desde Sempre… as peças estão todas no tabuleiro pra Guerras Secretas."
 
 **[1min50–2min10] Fase nova + sua única crítica**
 "É uma fase nova da Marvel, e óbvio que a gente ia estranhar algumas coisas. Não dava pra repetir a fórmula de antes. E, sinceramente, a Marvel precisava disso, depois de vários filmes fracos pós-Ultimato.
@@ -42,6 +42,7 @@ Minha única crítica: [quais cenas você acha que não precisavam estar lá]. F
 - Origem do Destino e da rivalidade com o Reed: Fantastic Four Annual #2 (1964)
 - As incursões: Avengers e New Avengers do Jonathan Hickman (2012–2015)
 - Guerras Secretas (Secret Wars, 2015), de Jonathan Hickman e Esad Ribić: Mundo Bélico, Destino como Deus-Imperador, Sue como esposa dele, a nave dos sobreviventes
+- Vingadores: A Cruzada das Crianças (Avengers: The Children's Crusade, 2010–2012), de Allan Heinberg e Jim Cheung: Billy e Tommy acham a Wanda na Latvéria, sem memória e noiva do Destino
 
 **Confira antes de gravar:**
 - Os papéis que você vai citar (quem destrói cada canhão, Shang-Chi e Magneto freando as Terras) batem com o que você viu
