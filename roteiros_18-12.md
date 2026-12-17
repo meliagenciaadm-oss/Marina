@@ -163,7 +163,7 @@ Agora lembra como o filme termina: o Steve, o único que lembra de tudo, virando
 ---
 
 ## EXTRA 2: "Por que o Steve não levantou o martelo?" (teoria)
-**Duração:** 45–60s · **Spoiler, com aviso** · Você falando para a câmera, tom de conversa
+**Duração:** 55–70s · **Spoiler, com aviso** · Você falando para a câmera, tom de conversa
 **Texto na tela (gancho):** Por que o Steve não levantou o Mjolnir? 🔨
 **Legenda:** ⚠️ Spoiler de Vingadores: Doutor Destino. Tô com essa teoria na cabeça… concorda ou tô viajando? #VingadoresDoutorDestino #Doomsday #CapitaoAmerica #Mjolnir #Marvel
 
@@ -180,12 +180,13 @@ Agora lembra como o filme termina: o Steve, o único que lembra de tudo, virando
 "Então eu acho que o Steve deixou de ser digno. O feitiço é claro: só quem for digno pode erguer o martelo.
 Em Ultimato, o Steve lutava pra proteger todo mundo. Aqui é diferente: o Destino levou o filho dele. A partir do momento que o Steve sente esse desejo de aniquilar o inimigo pessoal dele, aquela raiva, aquela vingança… ele deixa de ser digno."
 
-**[45–52s] Base nos quadrinhos**
-"E isso já aconteceu nos quadrinhos: em Pecado Original, de 2014, o próprio Thor perde a dignidade e não consegue mais levantar o martelo."
+**[45–55s] Já aconteceu antes: Thor (2011)**
+"E isso já aconteceu antes, no primeiro filme do Thor, de 2011. Por causa da arrogância e da vontade de guerra dele, o Odin tira os poderes do Thor e manda ele pra Terra. Ele encontra o martelo na cratera e não consegue levantar, porque deixou de ser digno. Só recupera o Mjolnir quando se sacrifica pra salvar os amigos.
+Com o Steve é a mesma ideia: a raiva tirou a dignidade dele. E talvez o arco dele em Guerras Secretas seja justamente voltar a ser digno."
 
-**[52–60s] Fechamento**
+**[55–65s] Fechamento**
 "Então, vocês concordam comigo ou eu tô viajando? Comenta aqui, porque eu quero saber se mais alguém pensou nisso."
 
 **Confira antes de gravar:**
 - Se o Steve tenta pegar o martelo antes ou depois de o Destino levar o James (a teoria funciona melhor se for depois)
-- Nos quadrinhos, em Original Sin (2014), Thor fica indigno depois de ouvir um segredo do Nick Fury. Se quiser contar isso no vídeo, fale só que "ele ouve um segredo e perde a dignidade"
+- Na edição, coloque o trecho do Thor tentando levantar o martelo na cratera (Thor, 2011)
